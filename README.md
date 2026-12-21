@@ -1,4 +1,4 @@
-# KTZ.　/　AYAKATAZ
+# KTZ.　
 
 **Interfaces web · Fiction interactive · Outils associatifs**
 
